@@ -11,14 +11,24 @@ import Layout from '../layouts/Layout.astro';
 
 <style>
 	main {
-		min-height: 100%;
+		min-height: 100vh;
 		display: flex;
 		flex-direction: column;
 		align-items: center;
-		justify-content: center;
 		text-align: center;
 		font-family: Inter, Roboto, 'Helvetica Neue', Arial, sans-serif;
 		padding: 24px;
+		box-sizing: border-box;
+	}
+
+	main::before {
+		content: '';
+		flex: 3;
+	}
+
+	main::after {
+		content: '';
+		flex: 1;
 	}
 
 	h1 {
