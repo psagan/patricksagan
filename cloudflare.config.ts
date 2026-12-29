@@ -7,6 +7,7 @@ export default defineConfig({
 		compatibilityDate: "2026-12-17",
 		compatibilityFlags: ['global_fetch_strictly_public'],
 		entrypoint,
+		domains: ["patricksagan.com", "www.patricksagan.com"],
 		env: {
 			ASSETS: bindings.assets(),
 		},
